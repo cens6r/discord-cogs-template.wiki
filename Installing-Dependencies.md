@@ -7,3 +7,5 @@ $ pip install -r requirements.txt
 ## List of dependencies
 - [discord.py](https://github.com/Rapptz/discord.py)
 - [python-dotenv](https://github.com/theskumar/python-dotenv)
+
+After installing all dependencies you can start [configuring your bot](https://github.com/cens6r/discord-cogs-template/wiki/Configuring).
